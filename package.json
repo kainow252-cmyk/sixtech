@@ -1,0 +1,12 @@
+{
+  "name": "sixtechbrasil",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html dist/",
+    "deploy": "npm run build && npx wrangler pages deploy dist --project-name sixtechbrasil"
+  },
+  "devDependencies": {
+    "wrangler": "^3.78.0"
+  }
+}
